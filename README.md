@@ -1,16 +1,49 @@
-## Hi there 👋
+刘文
 
-<!--
-**3dlowpeople/3dlowpeople** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 微信
+  wx1326937370
+- QQ
+  1326937370
+- 邮箱
+  1326937370@qq.com
+- 手机号
+  - 18228796440
+  - 17695471620
+- 身份证
+  513433199610021611
+- 出生年月
+  1996年10月02日
+- 地区
+  四川省凉山彝族自治州冕宁县
+- 工作
+  天津天津市武清区运河西街道建设北路2号泉州路派出所
+  天津武清区运河西街泉州路派出所
+- 学校
+  天津天津市西青区精武镇陈台子路天津公安警官职业学院
+- 手机
+  Vivo NEX3
+- 微博
+  https://weibo.com/u/6152158590
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+黄靖洋
+
+- 微信
+  hthy818
+- QQ
+  775747649
+- 邮箱
+  775747649@qq.com
+- 手机号
+  18889636998
+- 身份证
+  460102200108182417
+- 出生年月
+  2001年08月18日
+- 地区
+  - 海口市美兰区海甸三西路13号
+  - 海南省海口市振东区
+  - 海南省海口市龙华区海垦街道海南省农垦中学高中部小花园
+- 企业
+  定安黄竹华达综合商店（92469025L751028727）
